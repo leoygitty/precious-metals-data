@@ -1,0 +1,19 @@
+{
+  "description": "Gold-silver ratio (GSR) historical zone classification used by MetalMetric's GSR Signal Detector. The GSR is calculated by dividing the gold spot price by the silver spot price.",
+  "source": "https://metalmetric.com/tools/gsr-signal-detector",
+  "formula": "GSR = gold_spot_price / silver_spot_price",
+  "zones": [
+    {"zone":"extreme_buy_gold","label":"Extreme Buy Gold","min":0,"max":50,"signal":"Gold historically undervalued relative to silver. Rare."},
+    {"zone":"buy_gold","label":"Buy Gold","min":50,"max":65,"signal":"Gold relatively cheap vs historical average."},
+    {"zone":"neutral","label":"Neutral","min":65,"max":80,"signal":"Within normal historical range. No strong directional signal."},
+    {"zone":"buy_silver","label":"Buy Silver","min":80,"max":90,"signal":"Silver historically cheap relative to gold. Every time GSR exceeded 80:1, silver outperformed gold over the following 2-3 years."},
+    {"zone":"extreme_buy_silver","label":"Extreme Buy Silver","min":90,"max":999,"signal":"Strongest silver buy signal on record. Historically rare and has always reverted."}
+  ],
+  "historical_reference": [
+    {"event":"Coinage Act of 1792","year":1792,"gsr":15,"notes":"US law fixed the gold-silver ratio at 15:1"},
+    {"event":"Hunt Brothers Silver Peak","year":1980,"gsr":17,"notes":"Nelson & William Hunt attempted to corner the silver market. Silver hit $49.45/oz on January 18, 1980."},
+    {"event":"20th Century Average","year":null,"gsr":60,"notes":"Long-run average ratio during the 1900s"},
+    {"event":"50-Year Average","year":null,"gsr":65,"notes":"Average from approximately 1975-2025"},
+    {"event":"COVID Peak","year":2020,"gsr":127,"notes":"March 2020. Highest GSR ever recorded. Silver subsequently tripled."}
+  ]
+}

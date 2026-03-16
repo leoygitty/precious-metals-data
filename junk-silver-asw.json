@@ -1,0 +1,13 @@
+[
+  {"coin":"Morgan Dollar","date_range":"1878–1904, 1921","purity":0.9,"gross_weight_g":26.73,"asw_ozt":0.7734,"per_dollar_face_ozt":0.7734,"denomination":"$1.00"},
+  {"coin":"Peace Dollar","date_range":"1921–1935","purity":0.9,"gross_weight_g":26.73,"asw_ozt":0.7734,"per_dollar_face_ozt":0.7734,"denomination":"$1.00"},
+  {"coin":"Walking Liberty Half Dollar","date_range":"1916–1947","purity":0.9,"gross_weight_g":12.5,"asw_ozt":0.3617,"per_dollar_face_ozt":0.7234,"denomination":"$0.50"},
+  {"coin":"Franklin Half Dollar","date_range":"1948–1963","purity":0.9,"gross_weight_g":12.5,"asw_ozt":0.3617,"per_dollar_face_ozt":0.7234,"denomination":"$0.50"},
+  {"coin":"Kennedy Half Dollar (90%)","date_range":"1964","purity":0.9,"gross_weight_g":12.5,"asw_ozt":0.3617,"per_dollar_face_ozt":0.7234,"denomination":"$0.50"},
+  {"coin":"Kennedy Half Dollar (40%)","date_range":"1965–1970","purity":0.4,"gross_weight_g":11.5,"asw_ozt":0.1479,"per_dollar_face_ozt":0.2958,"denomination":"$0.50"},
+  {"coin":"Washington Quarter","date_range":"1932–1964","purity":0.9,"gross_weight_g":6.25,"asw_ozt":0.1808,"per_dollar_face_ozt":0.7232,"denomination":"$0.25"},
+  {"coin":"Standing Liberty Quarter","date_range":"1916–1930","purity":0.9,"gross_weight_g":6.25,"asw_ozt":0.1808,"per_dollar_face_ozt":0.7232,"denomination":"$0.25"},
+  {"coin":"Roosevelt Dime","date_range":"1946–1964","purity":0.9,"gross_weight_g":2.5,"asw_ozt":0.0723,"per_dollar_face_ozt":0.723,"denomination":"$0.10"},
+  {"coin":"Mercury Dime","date_range":"1916–1945","purity":0.9,"gross_weight_g":2.5,"asw_ozt":0.0723,"per_dollar_face_ozt":0.723,"denomination":"$0.10"},
+  {"coin":"War Nickel","date_range":"1942–1945","purity":0.35,"gross_weight_g":5.0,"asw_ozt":0.0563,"per_dollar_face_ozt":1.126,"denomination":"$0.05","notes":"35% silver, 56% copper, 9% manganese. Identified by large mintmark (P/D/S) above Monticello on reverse."}
+]

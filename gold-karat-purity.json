@@ -1,0 +1,8 @@
+[
+  {"karat":24,"purity":0.9999,"fineness":"999/9999","hallmarks":["999","9999","24K"],"common_use":"Bullion bars, Canadian Maple Leaf, American Gold Buffalo"},
+  {"karat":22,"purity":0.9167,"fineness":"916","hallmarks":["916","917","22K"],"common_use":"American Gold Eagle, Krugerrand, Gold Sovereign"},
+  {"karat":18,"purity":0.75,"fineness":"750","hallmarks":["750","18K","18KT"],"common_use":"Fine jewelry, luxury watches, Rolex"},
+  {"karat":14,"purity":0.5833,"fineness":"585","hallmarks":["585","14K","14KT"],"common_use":"Engagement rings, everyday jewelry, most US jewelry"},
+  {"karat":10,"purity":0.4167,"fineness":"417","hallmarks":["417","10K","10KT"],"common_use":"Affordable jewelry, class rings. US legal minimum to be marketed as gold (FTC)."},
+  {"karat":9,"purity":0.375,"fineness":"375","hallmarks":["375","9K","9KT"],"common_use":"Common in UK, Europe, and Australia"}
+]

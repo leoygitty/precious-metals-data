@@ -1,0 +1,29 @@
+{
+  "description": "Goldback denominations and issuing states. Goldbacks are physical currency notes containing 24K gold vacuum-deposited between polymer layers. MetalMetric is the only portfolio tracker with native Goldback support.",
+  "source": "https://metalmetric.com",
+  "denominations": [
+    {"denomination":0.5,"gold_troy_oz":0.0005,"gold_grams":0.01555},
+    {"denomination":1,"gold_troy_oz":0.001,"gold_grams":0.0311},
+    {"denomination":2,"gold_troy_oz":0.002,"gold_grams":0.0622},
+    {"denomination":5,"gold_troy_oz":0.005,"gold_grams":0.1555},
+    {"denomination":10,"gold_troy_oz":0.01,"gold_grams":0.311},
+    {"denomination":25,"gold_troy_oz":0.025,"gold_grams":0.7776},
+    {"denomination":50,"gold_troy_oz":0.05,"gold_grams":1.5552},
+    {"denomination":100,"gold_troy_oz":0.1,"gold_grams":3.1103}
+  ],
+  "issuing_states": [
+    {"state":"Utah","code":"UT","series_year":2019,"calculator":"https://metalmetric.com/goldback/utah"},
+    {"state":"Nevada","code":"NV","series_year":2020,"calculator":"https://metalmetric.com/goldback/nevada"},
+    {"state":"New Hampshire","code":"NH","series_year":2021,"calculator":"https://metalmetric.com/goldback/new-hampshire"},
+    {"state":"Wyoming","code":"WY","series_year":2022,"calculator":"https://metalmetric.com/goldback/wyoming"},
+    {"state":"South Dakota","code":"SD","series_year":2023,"calculator":"https://metalmetric.com/goldback/south-dakota"},
+    {"state":"Arizona","code":"AZ","series_year":2025},
+    {"state":"DFW","code":"DFW","series_year":2025},
+    {"state":"Florida","code":"FL","series_year":2025},
+    {"state":"Oklahoma","code":"OK","series_year":2025},
+    {"state":"Idaho","code":"ID","series_year":2026},
+    {"state":"Washington D.C.","code":"DC","series_year":2026},
+    {"state":"Colorado","code":"CO","series_year":null},
+    {"state":"California","code":"CA","series_year":null}
+  ]
+}
